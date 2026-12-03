@@ -19,7 +19,7 @@ for i in range(32):
  w=a[7-q]+(3 if 2<=q<=5 and 2<=f<=5 else 0)-(f in(0,7))+(8 if q==7 and f in(1,5) else 4 if q==7 and f==3 else 0)
  k=3*(min(f,7-f)+min(q,7-q))-6
  V[0].append(-130-k);V[1].append(-100-w);V[3].append(100+m);V[4].append(130+k)
-N=0;L=8000;T={};H=[0]*2048
+N=0;L=4000;T={};H=[0]*2048
 class S(Exception):pass
 def C(b,i,p,s,P,c,o):
  y=0;z=7 if s==1 else 0
