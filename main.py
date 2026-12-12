@@ -88,12 +88,11 @@ def R(b,s,d,a,e,y):
  T[k]=(B,2 if B<=a else 1 if B>=e else 0,z)
  return B
 def D(b,s):
- global N
+ global N;N=0
  v=G(b,s)
  if len(v)<2:return v[0] if v else None
  v.sort(key=lambda m:m[2]);B=v[0]
  for d in range(1,31):
-  N=0
   try:
    o=[]
    for m in v:
